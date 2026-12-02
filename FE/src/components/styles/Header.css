@@ -1,0 +1,23 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+}
+.navbar {
+    ul {
+        list-style: none;
+        display: flex;
+        gap: 1rem;
+        list-style-type: none;
+        justify-content: center;
+        li {
+            display: inline-block;
+            a {
+                text-decoration: none;
+            }
+        
+        } 
+    
+    }
+    
+}
